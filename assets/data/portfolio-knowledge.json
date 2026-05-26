@@ -1,0 +1,224 @@
+{
+  "candidate": {
+    "name": "Sukhpreet Singh Bhambra",
+    "location": "Kitchener, Ontario, Canada",
+    "email": "sukhpreet1616@gmail.com",
+    "phone": "+1 (437) 322-8445",
+    "linkedin": "https://www.linkedin.com/in/sukhpreet-singh-bhambra",
+    "github": "https://github.com/sukhpreet-singh-bhambra",
+    "resume": "resume.html",
+    "tagline": "Technical Delivery Lead, Scrum Master, FinTech Platform Professional, and Technical Lead"
+  },
+  "summary": [
+    "Sukhpreet Singh Bhambra is a technical delivery and application support professional with 9+ years of experience in Java, Spring Boot, REST APIs, SQL, PL/SQL, banking SaaS, and enterprise lending platforms.",
+    "He combines deep enterprise banking experience with recent Canadian full-stack web development training and Scrum leadership through an award-winning fintech capstone at Conestoga College.",
+    "He is especially well positioned for Scrum-led technical delivery, fintech platform leadership, backend engineering, release support, and technical lead opportunities across Ontario and Canada."
+  ],
+  "assistant_guidelines": {
+    "answering_style": [
+      "Answer only from confirmed portfolio, resume, education, project, and career data.",
+      "Keep answers professional, recruiter-friendly, and specific to Sukhpreet.",
+      "If a question asks for unconfirmed personal, legal, salary, immigration, availability, reference, or private information, do not guess.",
+      "When unsure, say the detail is not available in the portfolio and suggest contacting Sukhpreet directly."
+    ],
+    "safe_unknown_response": "I do not have that confirmed detail in Sukhpreet's portfolio data, so I do not want to guess. For the most accurate information, please contact Sukhpreet directly at sukhpreet1616@gmail.com or +1 (437) 322-8445.",
+    "conversation_starters": {
+      "greeting_response": "Hi, welcome. I can help you learn about Sukhpreet's career background, Scrum and delivery leadership, fintech projects, education, Canadian-market fit, or contact details. You can ask something like: What roles is he best suited for? How does he fit a Scrum role? What is Credit Pulse? How can I contact him?",
+      "help_response": "I can answer career-focused questions about Sukhpreet's experience, skills, projects, education, awards, Scrum leadership, technical management fit, resume, LinkedIn, GitHub, and contact details. Try asking: How does he fit a Scrum role, Tell me about his fintech background, or What makes Credit Pulse important?",
+      "thanks_response": "You're welcome. If you are reviewing Sukhpreet for an opportunity, I can also summarize his strongest fit, technical skills, project work, or contact details.",
+      "goodbye_response": "Thanks for visiting Sukhpreet's portfolio. If you need confirmed details beyond this site, please contact him directly at sukhpreet1616@gmail.com.",
+      "follow_up_questions": [
+        "Summarize his strongest fit",
+        "Show his technical skills",
+        "Explain his leadership experience",
+        "What makes him hireable in Canada?"
+      ]
+    },
+    "supported_topics": [
+      "professional summary",
+      "best-fit roles",
+      "Scrum Master and technical delivery fit",
+      "Java and Spring Boot experience",
+      "full-stack development",
+      "banking and fintech experience",
+      "FinnOne Neo CAS/LMS",
+      "Credit Pulse capstone project",
+      "education and WES-verified credentials",
+      "Canadian-market fit",
+      "technical leadership",
+      "application support and production support",
+      "cloud, database, and delivery tools",
+      "awards, certifications, and IELTS",
+      "community involvement",
+      "contact, resume, LinkedIn, and GitHub"
+    ]
+  },
+  "core_strengths": [
+    "Scrum-led technical delivery and stakeholder coordination",
+    "Enterprise-grade Java and Spring Boot development",
+    "Banking and fintech domain expertise, especially lending and loan origination",
+    "Release support, UAT coordination, RCA, debugging, and production issue handling",
+    "Modern frontend and full-stack experience with Next.js, React, NestJS, PostgreSQL, and MongoDB"
+  ],
+  "experience": [
+    {
+      "role": "Information Technology Field Technician",
+      "organization": "Conestoga College",
+      "location": "Kitchener, ON",
+      "dates": "Sep 2025 - Apr 2026",
+      "highlights": [
+        "Performed readiness checks across 50+ classrooms and labs",
+        "Resolved 10+ hardware, software, networking, printer, projector, and A/V issues per day",
+        "Reimaged and configured desktop and lab systems",
+        "Handled incident documentation and SLA-oriented ITSM service requests"
+      ]
+    },
+    {
+      "role": "Senior Technical Lead",
+      "organization": "Nucleus Software Exports Pvt. Ltd.",
+      "location": "Noida, India",
+      "dates": "Apr 2024 - Dec 2024",
+      "highlights": [
+        "Led Java and Spring Boot delivery for FinnOne Neo CAS and LMS across AWS and Oracle Cloud UAT and production environments",
+        "Owned governance for a 10+ member delivery team responsible for planning, development, testing, review, and implementation",
+        "Translated client requirements and BRDs into technical solutions and scoped delivery plans",
+        "Led RCA and stability improvements through code optimization, SQL tuning, and cross-team coordination"
+      ]
+    },
+    {
+      "role": "Technical Lead / Senior Software Engineer",
+      "organization": "Nucleus Software Exports Pvt. Ltd.",
+      "location": "Noida, India",
+      "dates": "Apr 2019 - Mar 2024",
+      "highlights": [
+        "Delivered Java-based banking enhancements using Spring, Hibernate, REST APIs, JDBC, SQL, and PL/SQL",
+        "Led 5 to 10 member teams in planning, code reviews, debugging, validation, and deployment support",
+        "Supported complex enterprise lending workflows with strong reliability and change-control discipline"
+      ]
+    },
+    {
+      "role": "Software Engineer / Associate Software Engineer / Internship Trainee",
+      "organization": "Nucleus Software Exports Pvt. Ltd.",
+      "location": "Noida, India",
+      "dates": "Jan 2015 - Mar 2019",
+      "highlights": [
+        "Progressed from trainee to engineer while developing, modifying, testing, and documenting Java-based application components",
+        "Supported change requests, bug investigation, and maintenance work for enterprise banking applications"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": ["Java", "SQL", "PL/SQL", "C++", "Python foundations"],
+    "frameworks": ["Spring Boot", "Spring Framework", "Hibernate", "JDBC", "REST APIs", "Next.js", "React", "React Router", "NestJS"],
+    "databases": ["PostgreSQL", "MongoDB", "Oracle"],
+    "cloud_and_delivery": ["AWS", "Oracle Cloud", "UAT support", "Production deployments", "Release readiness", "JIRA", "Stakeholder coordination"],
+    "business_context": ["FinnOne Neo CAS/LMS", "Digital lending", "Loan origination", "Credit assessment", "Requirement analysis", "RCA", "Technical documentation", "Scrum leadership"]
+  },
+  "education": [
+    {
+      "credential": "Post Graduate Ontario Certificate in Web Development",
+      "institution": "Conestoga College",
+      "location": "Kitchener, ON",
+      "dates": "Jan 2025 - Apr 2026",
+      "details": [
+        "Graduated with high distinction",
+        "CGPA: 3.9 / 4.0",
+        "Program covered full-stack web development, React, Node.js, JavaScript, responsive design, REST APIs, and Agile delivery"
+      ]
+    },
+    {
+      "credential": "Master of Computer Applications (WES verified)",
+      "institution": "International credential",
+      "details": ["Canadian equivalency: Master's degree"]
+    },
+    {
+      "credential": "Post Graduate Diploma in Computer Applications (WES verified)",
+      "institution": "International credential",
+      "details": ["Canadian equivalency: Postgraduate diploma"]
+    },
+    {
+      "credential": "Bachelor of Computer Applications (WES verified)",
+      "institution": "International credential",
+      "details": ["Canadian equivalency: Bachelor's degree (four years)"]
+    }
+  ],
+  "featured_project": {
+    "name": "Credit Pulse - Digital Loan Origination and Credit Assessment Platform",
+    "context": "Conestoga College capstone project, Jan 2026 - Apr 2026",
+    "roles": ["Product Owner", "Scrum Master", "Frontend / Backend Developer"],
+    "stack": ["Next.js", "React", "NestJS", "PostgreSQL", "MongoDB", "Tailwind CSS"],
+    "outcome": "Won First Place at the ACSIT Capstone Showcase 2026",
+    "summary": [
+      "Credit Pulse is a full-stack fintech platform for borrower onboarding, loan application workflows, credit assessment, admin review, and decision support.",
+      "Sukhpreet led product direction and contributed to both frontend and backend delivery.",
+      "The project helped demonstrate his ability to translate lending-domain knowledge into modern software product design."
+    ]
+  },
+  "awards_and_certifications": [
+    "First Place, ACSIT Capstone Showcase for Credit Pulse",
+    "SQL Intermediate Certificate from HackerRank",
+    "SQL Basic Certificate from HackerRank",
+    "Special Performance Recognition at Nucleus Software",
+    "Performance Recognition Awards at Nucleus Software",
+    "IELTS Academic overall band score: 8.0"
+  ],
+  "volunteer_and_community": [
+    "IT Club member at Conestoga College",
+    "Orientation Volunteer at Conestoga College",
+    "P4E Job Fair volunteer at Conestoga College",
+    "Student Experience mentor at Conestoga College",
+    "Snack and Chat volunteer at Conestoga College"
+  ],
+  "career_focus": {
+    "best_fit_roles": [
+      "Technical Delivery Manager",
+      "Scrum Master",
+      "Technical Manager",
+      "FinTech Platform Lead",
+      "Technical Lead",
+      "Backend Engineer",
+      "Production Support Engineer",
+      "Release Support Engineer"
+    ],
+    "canadian_market_positioning": [
+      "Strong for employers who want enterprise fintech depth plus recent Canadian education",
+      "Strong fit for regulated or operationally sensitive environments",
+      "Useful for teams that value Agile leadership, engineering delivery, and production support maturity"
+    ]
+  },
+  "recruiter_notes": {
+    "strongest_pitch": "Sukhpreet is strongest for employers that need Scrum-minded technical delivery, fintech or lending-domain understanding, production support maturity, and a candidate who has strengthened his profile with Canadian education and campus technical experience.",
+    "interview_talking_points": [
+      "9+ years across software engineering, application support, and technical leadership",
+      "Product Owner and Scrum Master experience on an award-winning fintech capstone",
+      "Java, Spring Boot, REST APIs, SQL, PL/SQL, Oracle, AWS, and Oracle Cloud exposure",
+      "Hands-on lending and loan-origination domain experience through FinnOne Neo CAS/LMS",
+      "Recent Canadian web development credential from Conestoga College with high distinction",
+      "First-place fintech capstone project demonstrating modern full-stack and Agile delivery"
+    ],
+    "limitations": [
+      "Portfolio data does not confirm salary expectations.",
+      "Portfolio data does not confirm work authorization, visa, or immigration status.",
+      "Portfolio data does not confirm exact interview availability.",
+      "Portfolio data does not include private references."
+    ]
+  },
+  "faq": [
+    {
+      "question": "What kind of jobs is Sukhpreet targeting?",
+      "answer": "Sukhpreet is targeting Technical Delivery Manager, Scrum Master, Technical Lead, fintech platform, backend engineering, release support, and related opportunities across Ontario and Canada."
+    },
+    {
+      "question": "What is his strongest technical background?",
+      "answer": "His strongest background is in Java, Spring Boot, REST APIs, SQL/PL-SQL, banking SaaS, enterprise lending platforms, and production support."
+    },
+    {
+      "question": "What makes him a strong candidate in Canada?",
+      "answer": "He combines 9+ years of enterprise software experience with local Canadian education, campus technical support experience, volunteer involvement, and a first-place award-winning capstone project."
+    },
+    {
+      "question": "How can someone contact him?",
+      "answer": "He can be contacted by email at sukhpreet1616@gmail.com, by phone at +1 (437) 322-8445, via LinkedIn, or through the resume and contact links on the portfolio."
+    }
+  ]
+}

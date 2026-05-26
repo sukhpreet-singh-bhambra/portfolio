@@ -1,0 +1,16 @@
+{
+  "name": "Sukhpreet Singh Bhambra Portfolio",
+  "short_name": "SSB Portfolio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#f6f2ea",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "96x96",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
