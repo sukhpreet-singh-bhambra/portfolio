@@ -1,13 +1,13 @@
 # Sukhpreet Singh Bhambra Portfolio
 
-Personal portfolio website for Sukhpreet Singh Bhambra, focused on technical delivery leadership, Scrum coordination, and fintech platform experience.
+Personal portfolio website for Sukhpreet Singh Bhambra, focused on full-stack development, React/Next.js, Node.js, APIs, databases, fintech platform experience, and senior technical leadership.
 
 ## Overview
 
 This repository contains a static portfolio site with:
 
-- A responsive homepage for profile, experience, featured project, skills, education, and contact details.
-- A dedicated resume page with print/save PDF support.
+- A responsive homepage for profile, experience, featured projects, skills, education, and contact details.
+- A dedicated resume page with print/save PDF support and a downloadable DOCX resume.
 - Portfolio data rendered through JavaScript.
 - Resume, portrait, favicon, robots file, and web manifest assets.
 
